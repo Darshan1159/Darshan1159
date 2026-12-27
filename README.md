@@ -81,26 +81,6 @@ I am an AI/ML student at **Lovely Professional University**, interested in build
   </tr>
 </table>
 
----
-
-## 🚀 My GitHub Repositories
-
-Here are my projects and repositories:
-
-| # | Repository | Description | Language |
-|---:|---|---|---|
-| 1 | [StudentmanagementSystem2](https://github.com/Darshan1159/StudentmanagementSystem2) | Student management project | Java |
-| 2 | [AccessAI-Lite](https://github.com/Darshan1159/AccessAI-Lite) | A talking camera for blind and low-vision users | JavaScript |
-| 3 | [spark](https://github.com/Darshan1159/spark) | Student resume portal | HTML |
-| 4 | [devflow-ai](https://github.com/Darshan1159/devflow-ai) | AI chatbot project | TypeScript |
-| 5 | [AI-RESUME-SCREENING-SYSTEM](https://github.com/Darshan1159/AI-RESUME-SCREENING-SYSTEM) | AI-based resume screening project | Python |
-| 6 | [portfoliio](https://github.com/Darshan1159/portfoliio) | Personal portfolio website | HTML |
-| 7 | [SHOPIASSIST-AI](https://github.com/Darshan1159/SHOPIASSIST-AI) | AI shopping assistant project | Python |
-| 8 | [StudentmanagementSystem](https://github.com/Darshan1159/StudentmanagementSystem) | Student management project | C++ |
-| 9 | [Recommendationsystem](https://github.com/Darshan1159/Recommendationsystem) | Recommendation system project | Jupyter Notebook |
-
----
-
 ## 📈 GitHub Analytics
 
 <div align="center">
