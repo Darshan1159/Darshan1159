@@ -87,8 +87,6 @@ I am an AI/ML student at **Lovely Professional University**, interested in build
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Darshan1159&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darshan1159&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
 <img src="https://streak-stats.demolab.com?user=Darshan1159&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
