@@ -27,7 +27,6 @@ I am an AI/ML student at **Lovely Professional University**, interested in build
 
 ## 🧠 Core Interests
 
-- 📊 Data Analysis and Exploratory Data Analysis
 - 🤖 Machine Learning and Model Building
 - 🧩 Generative AI and LLM-based Applications
 - 👁️ Computer Vision
@@ -52,7 +51,7 @@ I am an AI/ML student at **Lovely Professional University**, interested in build
     </td>
   </tr>
   <tr>
-    <td align="center"><b>📊 Data Science & ML</b></td>
+    <td align="center"><b>📊MachineLearning</b></td>
     <td align="center">
       <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
