@@ -103,6 +103,8 @@ I am an AI/ML student at **Lovely Professional University**, interested in build
 
 [![GitHub](https://img.shields.io/badge/GitHub-Darshan1159-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Darshan1159)
 
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gurudarshan639@gmail.com)
+
 </div>
 
 ---
