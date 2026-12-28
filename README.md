@@ -1,6 +1,6 @@
  <div align="center">
 
-# 👋 Hi, I'm Guru Darshan
+# 👋 Hi, I'm GuruDarshan
 
 ### AI/ML Student | Aspiring Machine Learning Engineer
 
